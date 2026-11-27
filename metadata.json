@@ -1,0 +1,8 @@
+{
+  "name": "SupportLab",
+  "description": "Public documentation powered support for OpenText products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
